@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unofficial GTA VI fan site — Jason, Lucia, Vice City and the state of Leonida. Built with pure HTML & CSS.">
+  <meta name="theme-color" content="#0c0714">
+  <title>Grand Theft Auto VI — Welcome to Leonida (Fan Site)</title>
+
+  <!-- Social share preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Grand Theft Auto VI — Welcome to Leonida (Fan Site)">
+  <meta property="og:description" content="Jason, Lucia, Vice City and the state of Leonida. An unofficial fan site.">
+  <!-- og:image needs a full https:// URL once the site is hosted -->
+  <meta property="og:image" content="public/images/hero/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="public/images/brand/logo-vi-small.png">
+  <!-- Fonts are self-hosted in public/fonts, so the site works offline -->
+  <link rel="preload" as="font" type="font/woff2" href="public/fonts/anton-400.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="public/fonts/poppins-400.woff2" crossorigin>
+  <link rel="preload" as="image" href="public/images/hero/hero.jpg" media="(min-width: 761px)">
+  <link rel="preload" as="image" href="public/images/hero/hero-mobile.jpg" media="(max-width: 760px)">
+  <link rel="stylesheet" href="public/css/style.css">
+</head>
+<body id="top">
+
+  <div class="progress" aria-hidden="true"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="nav">
+    <a href="#top" class="brand" aria-label="GTA VI — home">
+      <img src="public/images/brand/logo-vi-small.png" alt="" width="51" height="40">
+      <span>Grand Theft Auto</span>
+    </a>
+
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="#close" class="menu-close" aria-label="Close menu">&times;</a>
+      <a href="#story">Story</a>
+      <a href="#characters">People</a>
+      <a href="#leonida">Places</a>
+      <a href="#trailers">Trailers</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://www.rockstargames.com/VI" class="btn btn-sm" target="_blank" rel="noopener">Buy Now</a>
+    </nav>
+
+    <a href="#menu" class="burger" aria-label="Open menu"><span></span><span></span><span></span></a>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <picture class="hero-bg">
+        <source media="(max-width: 760px)" srcset="public/images/hero/hero-mobile.jpg">
+        <img src="public/images/hero/hero.jpg" alt="Jason and Lucia standing on a Vice City rooftop at dusk, armed, with a police helicopter overhead" width="2400" height="1350" fetchpriority="high">
+      </picture>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <span class="live-badge"><i></i> Out Now</span>
+        <h1 class="hero-title">
+          <span class="hero-pre">Grand Theft Auto</span>
+          <img class="hero-logo" src="public/images/brand/logo-vi.png" alt="VI" width="700" height="548">
+        </h1>
+        <p class="hero-tag">Two partners. One last shot at the good life. Welcome to Leonida.</p>
+        <div class="hero-cta">
+          <a href="#trailers" class="btn"><span class="tri" aria-hidden="true"></span> Watch Trailers</a>
+          <a href="#leonida" class="btn btn-ghost">Explore Leonida</a>
+        </div>
+        <p class="platforms-line">PlayStation 5 <b>&middot;</b> Xbox Series X|S</p>
+      </div>
+
+      <a href="#story" class="scroll-hint" aria-label="Scroll down"></a>
+    </section>
+
+    <!-- ================= TICKER ================= -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Vice City &#9733; Leonida Keys &#9733; Grassrivers &#9733; Port Gellhorn &#9733; Ambrosia &#9733; Mount Kalaga &#9733; Out Now &#9733;</span>
+        <span>Vice City &#9733; Leonida Keys &#9733; Grassrivers &#9733; Port Gellhorn &#9733; Ambrosia &#9733; Mount Kalaga &#9733; Out Now &#9733;</span>
+      </div>
+    </div>
+
+    <!-- ================= STORY ================= -->
+    <section class="section" id="story">
+      <div class="story-grid">
+        <div class="story-text reveal">
+          <span class="eyebrow">The Story</span>
+          <h2 class="title">Sun. Sin. <span class="grad">Leonida.</span></h2>
+          <p>Grand Theft Auto VI takes the series back to <strong>Vice City</strong> and the wider state of <strong>Leonida</strong> &mdash; a sun-scorched, neon-lit, Florida-inspired corner of America where everything is bigger, louder and a little bit unhinged.</p>
+          <p>The story follows <strong>Lucia Caminos</strong> and <strong>Jason Duval</strong>, a couple whose small-time criminal partnership goes sideways after a job goes wrong &mdash; pulling them into a conspiracy that stretches across the whole state.</p>
+          <p>Expect the sharp satire, cinematic storytelling and obsessive detail the series is famous for, built for a new generation of consoles.</p>
+          <a href="#characters" class="link-arrow">Meet the players &rarr;</a>
+        </div>
+
+        <figure class="cover reveal">
+          <img src="public/images/misc/cover-art.jpg" alt="Official Grand Theft Auto VI cover art" width="900" height="1232" loading="lazy">
+          <figcaption>Official cover art</figcaption>
+        </figure>
+      </div>
+
+      <div class="stats">
+        <div class="stat reveal"><b>2</b><span>Protagonists</span></div>
+        <div class="stat reveal"><b>6</b><span>Regions</span></div>
+        <div class="stat reveal"><b>13</b><span>Years after GTA V</span></div>
+        <div class="stat reveal"><b>1</b><span>Wild State</span></div>
+      </div>
+    </section>
+
+    <!-- ================= CHARACTERS ================= -->
+    <section class="section" id="characters">
+      <div class="section-head center reveal">
+        <span class="eyebrow">The People</span>
+        <h2 class="title">Meet the <span class="grad">Players</span></h2>
+        <p class="lead">Two leads, a whole lot of bad influences.</p>
+      </div>
+
+      <div class="duo">
+        <article class="lead-card reveal" style="--accent:#ff4fa0;">
+          <img src="public/images/characters/lucia.jpg" alt="Lucia Caminos aiming a pistol" width="1600" height="900" loading="lazy" style="object-position: 22% 35%;">
+          <div class="lead-info">
+            <span class="role">Protagonist</span>
+            <h3>Lucia Caminos</h3>
+            <p>Taught to throw a punch before she could ride a bike, Lucia has been fighting her whole life &mdash; and one fight for her family landed her in Leonida Penitentiary. She's out now, and this time she plans to play it smart.</p>
+          </div>
+        </article>
+
+        <article class="lead-card reveal" style="--accent:#47d7ff;">
+          <img src="public/images/characters/jason.jpg" alt="Jason Duval sitting in a car" width="1600" height="900" loading="lazy" style="object-position: 45% 30%;">
+          <div class="lead-info">
+            <span class="role">Protagonist</span>
+            <h3>Jason Duval</h3>
+            <p>Raised around small-time crooks, Jason tried the Army to straighten out. It didn't stick. Now he's down in the Leonida Keys running jobs for local dealers &mdash; and wondering if there's a way out that doesn't end in a cell.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="cast">
+        <article class="cast-card reveal" tabindex="0">
+          <img src="public/images/characters/cal.jpg" alt="Cal Hampton" width="1000" height="562" loading="lazy" style="object-position: 80% 30%;">
+          <div class="cast-info">
+            <small>The Best Friend</small>
+            <h4>Cal Hampton</h4>
+            <p>Jason's buddy and the crew's resident conspiracy theorist. Happiest at home with a cold beer and a radio tuned to Coast Guard chatter.</p>
+          </div>
+        </article>
+        <article class="cast-card reveal" tabindex="0">
+          <img src="public/images/characters/boobie.jpg" alt="Boobie Ike" width="1000" height="562" loading="lazy" style="object-position: 38% 35%;">
+          <div class="cast-info">
+            <small>The Mogul</small>
+            <h4>Boobie Ike</h4>
+            <p>A Vice City legend who turned street money into real estate, a strip club and a recording studio. Talks like a businessman, still thinks like a hustler.</p>
+          </div>
+        </article>
+        <article class="cast-card reveal" tabindex="0">
+          <img src="public/images/characters/drequan.jpg" alt="Dre'Quan Priest" width="1000" height="562" loading="lazy" style="object-position: 48% 30%;">
+          <div class="cast-info">
+            <small>The Manager</small>
+            <h4>Dre'Quan Priest</h4>
+            <p>Always hustling, Dre'Quan wants to be the next big name in the Vice City music scene &mdash; and he's betting everything on his newest act.</p>
+          </div>
+        </article>
+        <article class="cast-card reveal" tabindex="0">
+          <img src="public/images/characters/real-dimez.jpg" alt="Real Dimez, Bae-Luxe and Roxy" width="1000" height="562" loading="lazy" style="object-position: 45% 40%;">
+          <div class="cast-info">
+            <small>The Duo</small>
+            <h4>Real Dimez</h4>
+            <p>Best friends Bae-Luxe and Roxy turned social-media clout into a rap career. Now they're chasing the hit that makes it last.</p>
+          </div>
+        </article>
+        <article class="cast-card reveal" tabindex="0">
+          <img src="public/images/characters/raul.jpg" alt="Raul Bautista" width="1000" height="562" loading="lazy" style="object-position: 62% 30%;">
+          <div class="cast-info">
+            <small>The Pro</small>
+            <h4>Raul Bautista</h4>
+            <p>A seasoned bank robber with charm and nerve to spare, always looking for fresh talent willing to take big risks for bigger payouts.</p>
+          </div>
+        </article>
+        <article class="cast-card reveal" tabindex="0">
+          <img src="public/images/characters/brian.jpg" alt="Brian Heder" width="1000" height="562" loading="lazy" style="object-position: 52% 30%;">
+          <div class="cast-info">
+            <small>The Old-Timer</small>
+            <h4>Brian Heder</h4>
+            <p>An old-school smuggler who's been moving product through the Keys for decades &mdash; and, conveniently, Jason's landlord of sorts.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= LEONIDA (CSS-only tabs) ================= -->
+    <section class="section" id="leonida">
+      <div class="section-head center reveal">
+        <span class="eyebrow">The Places</span>
+        <h2 class="title">Explore <span class="grad">Leonida</span></h2>
+        <p class="lead">From neon nightlife to alligator swamps &mdash; pick a region.</p>
+      </div>
+
+      <div class="tabs">
+        <input type="radio" name="loc" id="loc-vice" checked>
+        <input type="radio" name="loc" id="loc-keys">
+        <input type="radio" name="loc" id="loc-grass">
+        <input type="radio" name="loc" id="loc-port">
+        <input type="radio" name="loc" id="loc-amb">
+        <input type="radio" name="loc" id="loc-kal">
+
+        <div class="tab-labels">
+          <label for="loc-vice">Vice City</label>
+          <label for="loc-keys">Leonida Keys</label>
+          <label for="loc-grass">Grassrivers</label>
+          <label for="loc-port">Port Gellhorn</label>
+          <label for="loc-amb">Ambrosia</label>
+          <label for="loc-kal">Mount Kalaga</label>
+        </div>
+
+        <div class="panels">
+          <article class="panel p-vice">
+            <figure class="place-img"><img src="public/images/places/vice-city.jpg" alt="The Vice City sign at sunset with a plane flying overhead" width="1600" height="900" loading="lazy"></figure>
+            <div class="panel-info">
+              <span class="tag">The neon heart of Leonida</span>
+              <h3>Vice City</h3>
+              <p>Beachfront hotels, packed nightclubs, glittering high-rises and a party that never really stops. Vice City is where fortunes are made overnight &mdash; and lost even faster.</p>
+              <ul class="facts">
+                <li>Beaches, high-rises &amp; nightlife</li>
+                <li>Home of the local music scene</li>
+                <li>The biggest city in the state</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="panel p-keys">
+            <figure class="place-img"><img src="public/images/places/leonida-keys.jpg" alt="Aerial view of the Leonida Keys islands and a long bridge" width="1600" height="900" loading="lazy"></figure>
+            <div class="panel-info">
+              <span class="tag">Island life, island rules</span>
+              <h3>Leonida Keys</h3>
+              <p>A chain of sun-bleached islands strung together by long bridges &mdash; fishing boats, dive bars, turquoise water and plenty of places to stash things nobody should find.</p>
+              <ul class="facts">
+                <li>Island-hopping bridges</li>
+                <li>Boats, fishing &amp; smuggling routes</li>
+                <li>Where Jason's story begins</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="panel p-grass">
+            <figure class="place-img"><img src="public/images/places/grassrivers.jpg" alt="Airboats racing through the Grassrivers wetlands under a helicopter" width="1600" height="900" loading="lazy"></figure>
+            <div class="panel-info">
+              <span class="tag">Swamp country</span>
+              <h3>Grassrivers</h3>
+              <p>Leonida's vast wetland &mdash; mangrove channels, roaring airboats and alligators that do not care about your plans. Out here, nobody hears anything.</p>
+              <ul class="facts">
+                <li>Airboats &amp; mangrove channels</li>
+                <li>Alligator territory</li>
+                <li>Off-grid hideouts</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="panel p-port">
+            <figure class="place-img"><img src="public/images/places/port-gellhorn.jpg" alt="Port Gellhorn town seen from above at sunset" width="1600" height="900" loading="lazy"></figure>
+            <div class="panel-info">
+              <span class="tag">The boom years are over</span>
+              <h3>Port Gellhorn</h3>
+              <p>A faded seaside town where the good times left a long time ago &mdash; rusting docks, cheap motels, strip malls and folks getting by however they can.</p>
+              <ul class="facts">
+                <li>Forgotten seaside resort</li>
+                <li>Docks &amp; heavy industry</li>
+                <li>Cheap motels, bigger secrets</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="panel p-amb">
+            <figure class="place-img"><img src="public/images/places/ambrosia.jpg" alt="A biker gang riding down the main road in Ambrosia" width="1600" height="900" loading="lazy"></figure>
+            <div class="panel-info">
+              <span class="tag">Sugar &amp; smoke</span>
+              <h3>Ambrosia</h3>
+              <p>Sugar-cane country in the heart of the state &mdash; refinery smokestacks, endless back roads, biker bars and a small-town crowd that runs things its own way.</p>
+              <ul class="facts">
+                <li>Cane fields &amp; the sugar refinery</li>
+                <li>Biker bars &amp; back roads</li>
+                <li>Small town, big trouble</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="panel p-kal">
+            <figure class="place-img"><img src="public/images/places/mount-kalaga.jpg" alt="A helicopter flying over the forests of Mount Kalaga National Park" width="1600" height="900" loading="lazy"></figure>
+            <div class="panel-info">
+              <span class="tag">Into the wild</span>
+              <h3>Mount Kalaga</h3>
+              <p>Leonida's rugged national park &mdash; thick forests, winding rivers and dirt trails made for hunting, off-roading and getting lost on purpose.</p>
+              <ul class="facts">
+                <li>National park wilderness</li>
+                <li>Hunting, fishing &amp; off-roading</li>
+                <li>Trails, rivers &amp; wildlife</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <a class="map-card reveal" href="public/images/misc/leonida-map.jpg" target="_blank" rel="noopener">
+        <img src="public/images/misc/leonida-map.jpg" alt="" width="1400" height="1917" loading="lazy">
+        <span class="map-text">
+          <small>Official poster</small>
+          <strong>View the map of Leonida</strong>
+          <em>Open full size &nearr;</em>
+        </span>
+      </a>
+    </section>
+
+    <!-- ================= ONLY IN LEONIDA BANNER ================= -->
+    <section class="banner">
+      <img src="public/images/misc/only-in-leonida.jpg" alt="Cal Hampton floating in a pool on an inflatable flamingo" width="2000" height="800" loading="lazy">
+      <div class="banner-text reveal">
+        <p class="neon">Only in Leonida</p>
+        <h2 class="title">Weird. Wild. <span class="grad">Wonderful.</span></h2>
+      </div>
+    </section>
+
+    <!-- ================= TRAILERS ================= -->
+    <section class="section" id="trailers">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Watch</span>
+        <h2 class="title">The <span class="grad">Trailers</span></h2>
+        <p class="lead">Every trailer opens on YouTube.</p>
+      </div>
+
+      <a class="trailer trailer-feature reveal" href="https://www.youtube.com/@RockstarGames/videos" target="_blank" rel="noopener">
+        <img src="public/images/trailers/launch-trailer.jpg" alt="Jason and Lucia beside a red car, Launch Trailer key art" width="1600" height="900" loading="lazy">
+        <span class="play" aria-hidden="true"></span>
+        <span class="trailer-info">
+          <small>Watch on YouTube</small>
+          <strong>Launch Trailer</strong>
+        </span>
+      </a>
+
+      <div class="trailer-row">
+        <a class="trailer reveal" href="https://www.youtube.com/watch?v=tJbzMqJGH4k" target="_blank" rel="noopener">
+          <img src="public/images/trailers/extended-look.jpg" alt="An Extended Look key art" width="1000" height="562" loading="lazy">
+          <span class="play" aria-hidden="true"></span>
+          <span class="trailer-info"><small>Gameplay</small><strong>An Extended Look</strong></span>
+        </a>
+        <a class="trailer reveal" href="https://www.youtube.com/watch?v=VQRLujxTm3c" target="_blank" rel="noopener">
+          <img src="public/images/trailers/trailer-2.jpg" alt="Trailer 2 key art" width="720" height="1067" loading="lazy">
+          <span class="play" aria-hidden="true"></span>
+          <span class="trailer-info"><small>May 2025</small><strong>Trailer 2</strong></span>
+        </a>
+        <a class="trailer reveal" href="https://www.youtube.com/watch?v=QdBZY2fkU-0" target="_blank" rel="noopener">
+          <img src="public/images/trailers/trailer-1.jpg" alt="Trailer 1 key art" width="720" height="1067" loading="lazy">
+          <span class="play" aria-hidden="true"></span>
+          <span class="trailer-info"><small>December 2023</small><strong>Trailer 1</strong></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+    <section class="section" id="features">
+      <div class="section-head reveal">
+        <span class="eyebrow">Life in Leonida</span>
+        <h2 class="title">Bigger. Louder. <span class="grad">Wilder.</span></h2>
+      </div>
+
+      <div class="features">
+        <article class="feature reveal">
+          <img src="public/images/features/duo.jpg" alt="Lucia and Jason driving through Vice City" width="900" height="506" loading="lazy">
+          <div><span class="num">01</span><h3>Two Protagonists</h3><p>A ride-or-die couple at the heart of the story. Their partnership &mdash; and their trust in each other &mdash; drives everything.</p></div>
+        </article>
+        <article class="feature reveal">
+          <img src="public/images/features/state.jpg" alt="Vice City skyline and bay at sunset" width="900" height="506" loading="lazy">
+          <div><span class="num">02</span><h3>A Whole State</h3><p>Not just a city: islands, swamps, farm towns, a national park and the neon sprawl of Vice City, all on one map.</p></div>
+        </article>
+        <article class="feature reveal">
+          <img src="public/images/features/social.jpg" alt="Two men posing for a phone camera" width="900" height="506" loading="lazy">
+          <div><span class="num">03</span><h3>Social Media Chaos</h3><p>Viral clips, influencers and only-in-Leonida moments &mdash; a world that's always filming.</p></div>
+        </article>
+        <article class="feature reveal">
+          <img src="public/images/features/heists.jpg" alt="Jason and Lucia robbing a store in masks" width="900" height="506" loading="lazy">
+          <div><span class="num">04</span><h3>Heists &amp; Hustles</h3><p>From convenience-store stick-ups to bigger scores &mdash; crime is the family business, and business is good.</p></div>
+        </article>
+        <article class="feature reveal">
+          <img src="public/images/features/vehicles.jpg" alt="Boats packed together at a sandbar party" width="900" height="506" loading="lazy">
+          <div><span class="num">05</span><h3>Land, Sea &amp; Air</h3><p>Muscle cars, motorbikes, speedboats and airboats &mdash; Leonida is built to be driven, sailed and flown over.</p></div>
+        </article>
+        <article class="feature reveal">
+          <img src="public/images/features/world.jpg" alt="A green iguana on a rock by the sea" width="900" height="506" loading="lazy">
+          <div><span class="num">06</span><h3>A Living World</h3><p>Packed beaches, busy streets, wildlife everywhere &mdash; a world that keeps moving whether you're watching or not.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY (CSS-only lightbox) ================= -->
+    <section class="section" id="gallery">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Screenshots</span>
+        <h2 class="title">The <span class="grad">Gallery</span></h2>
+        <p class="lead">Official screenshots. Click any shot to view it full size.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <a href="#shot-1" class="shot big reveal"><img src="public/images/gallery/thumbs/01.jpg" alt="Twisting towers on the Vice City waterfront" loading="lazy" width="1600" height="900"></a>
+        <a href="#shot-2" class="shot reveal"><img src="public/images/gallery/thumbs/02.jpg" alt="Jason and Lucia escaping on a motorbike" loading="lazy" width="1600" height="900"></a>
+        <a href="#shot-3" class="shot reveal"><img src="public/images/gallery/thumbs/03.jpg" alt="Marina with yachts and the downtown skyline" loading="lazy" width="1600" height="900"></a>
+        <a href="#shot-4" class="shot reveal"><img src="public/images/gallery/thumbs/04.jpg" alt="Jason and Lucia embracing at sunset" loading="lazy" width="1600" height="900"></a>
+        <a href="#shot-5" class="shot reveal"><img src="public/images/gallery/thumbs/05.jpg" alt="Neon gas station at dusk" loading="lazy" width="1600" height="900"></a>
+        <a href="#shot-6" class="shot wide reveal"><img src="public/images/gallery/thumbs/06.jpg" alt="Wetlands with the city skyline in the distance" loading="lazy" width="1600" height="900"></a>
+        <a href="#shot-7" class="shot reveal"><img src="public/images/gallery/thumbs/07.jpg" alt="Custom pink muscle car on a palm-lined street" loading="lazy" width="1600" height="900"></a>
+        <a href="#shot-8" class="shot reveal"><img src="public/images/gallery/thumbs/08.jpg" alt="Red canyon road in Mount Kalaga" loading="lazy" width="1600" height="900"></a>
+        <a href="#shot-9" class="shot big reveal"><img src="public/images/gallery/thumbs/09.jpg" alt="Jason and Lucia on a dock in Vice City" loading="lazy" width="1600" height="900"></a>
+        <a href="#shot-10" class="shot reveal"><img src="public/images/gallery/thumbs/10.jpg" alt="Crowded nightclub dance floor" loading="lazy" width="1600" height="900"></a>
+        <a href="#shot-11" class="shot reveal"><img src="public/images/gallery/thumbs/11.jpg" alt="Old motel sign in Port Gellhorn at night" loading="lazy" width="1600" height="900"></a>
+        <a href="#shot-12" class="shot wide reveal"><img src="public/images/gallery/thumbs/12.jpg" alt="Vice City skyline at night" loading="lazy" width="1600" height="900"></a>
+      </div>
+
+      <!-- Lightboxes (open with :target) -->
+      <div class="lightbox" id="shot-1"><a href="#gallery-closed" class="lb-bg" aria-label="Close"></a><figure><img src="public/images/gallery/01.jpg" alt="Twisting towers on the Vice City waterfront" width="1600" height="900" loading="lazy"><figcaption>Vice City waterfront &middot; 1 / 12</figcaption></figure><a href="#shot-12" class="lb-nav lb-prev" aria-label="Previous">&lsaquo;</a><a href="#shot-2" class="lb-nav lb-next" aria-label="Next">&rsaquo;</a><a href="#gallery-closed" class="lb-close" aria-label="Close">&times;</a></div>
+      <div class="lightbox" id="shot-2"><a href="#gallery-closed" class="lb-bg" aria-label="Close"></a><figure><img src="public/images/gallery/02.jpg" alt="Jason and Lucia escaping on a motorbike" width="1600" height="900" loading="lazy"><figcaption>The getaway &middot; 2 / 12</figcaption></figure><a href="#shot-1" class="lb-nav lb-prev" aria-label="Previous">&lsaquo;</a><a href="#shot-3" class="lb-nav lb-next" aria-label="Next">&rsaquo;</a><a href="#gallery-closed" class="lb-close" aria-label="Close">&times;</a></div>
+      <div class="lightbox" id="shot-3"><a href="#gallery-closed" class="lb-bg" aria-label="Close"></a><figure><img src="public/images/gallery/03.jpg" alt="Marina with yachts and the downtown skyline" width="1600" height="900" loading="lazy"><figcaption>Marina &amp; downtown &middot; 3 / 12</figcaption></figure><a href="#shot-2" class="lb-nav lb-prev" aria-label="Previous">&lsaquo;</a><a href="#shot-4" class="lb-nav lb-next" aria-label="Next">&rsaquo;</a><a href="#gallery-closed" class="lb-close" aria-label="Close">&times;</a></div>
+      <div class="lightbox" id="shot-4"><a href="#gallery-closed" class="lb-bg" aria-label="Close"></a><figure><img src="public/images/gallery/04.jpg" alt="Jason and Lucia embracing at sunset" width="1600" height="900" loading="lazy"><figcaption>Jason &amp; Lucia &middot; 4 / 12</figcaption></figure><a href="#shot-3" class="lb-nav lb-prev" aria-label="Previous">&lsaquo;</a><a href="#shot-5" class="lb-nav lb-next" aria-label="Next">&rsaquo;</a><a href="#gallery-closed" class="lb-close" aria-label="Close">&times;</a></div>
+      <div class="lightbox" id="shot-5"><a href="#gallery-closed" class="lb-bg" aria-label="Close"></a><figure><img src="public/images/gallery/05.jpg" alt="Neon gas station at dusk" width="1600" height="900" loading="lazy"><figcaption>Neon nights &middot; 5 / 12</figcaption></figure><a href="#shot-4" class="lb-nav lb-prev" aria-label="Previous">&lsaquo;</a><a href="#shot-6" class="lb-nav lb-next" aria-label="Next">&rsaquo;</a><a href="#gallery-closed" class="lb-close" aria-label="Close">&times;</a></div>
+      <div class="lightbox" id="shot-6"><a href="#gallery-closed" class="lb-bg" aria-label="Close"></a><figure><img src="public/images/gallery/06.jpg" alt="Wetlands with the city skyline in the distance" width="1600" height="900" loading="lazy"><figcaption>Grassrivers &middot; 6 / 12</figcaption></figure><a href="#shot-5" class="lb-nav lb-prev" aria-label="Previous">&lsaquo;</a><a href="#shot-7" class="lb-nav lb-next" aria-label="Next">&rsaquo;</a><a href="#gallery-closed" class="lb-close" aria-label="Close">&times;</a></div>
+      <div class="lightbox" id="shot-7"><a href="#gallery-closed" class="lb-bg" aria-label="Close"></a><figure><img src="public/images/gallery/07.jpg" alt="Custom pink muscle car on a palm-lined street" width="1600" height="900" loading="lazy"><figcaption>Street style &middot; 7 / 12</figcaption></figure><a href="#shot-6" class="lb-nav lb-prev" aria-label="Previous">&lsaquo;</a><a href="#shot-8" class="lb-nav lb-next" aria-label="Next">&rsaquo;</a><a href="#gallery-closed" class="lb-close" aria-label="Close">&times;</a></div>
+      <div class="lightbox" id="shot-8"><a href="#gallery-closed" class="lb-bg" aria-label="Close"></a><figure><img src="public/images/gallery/08.jpg" alt="Red canyon road in Mount Kalaga" width="1600" height="900" loading="lazy"><figcaption>Mount Kalaga &middot; 8 / 12</figcaption></figure><a href="#shot-7" class="lb-nav lb-prev" aria-label="Previous">&lsaquo;</a><a href="#shot-9" class="lb-nav lb-next" aria-label="Next">&rsaquo;</a><a href="#gallery-closed" class="lb-close" aria-label="Close">&times;</a></div>
+      <div class="lightbox" id="shot-9"><a href="#gallery-closed" class="lb-bg" aria-label="Close"></a><figure><img src="public/images/gallery/09.jpg" alt="Jason and Lucia on a dock in Vice City" width="1600" height="900" loading="lazy"><figcaption>Partners in crime &middot; 9 / 12</figcaption></figure><a href="#shot-8" class="lb-nav lb-prev" aria-label="Previous">&lsaquo;</a><a href="#shot-10" class="lb-nav lb-next" aria-label="Next">&rsaquo;</a><a href="#gallery-closed" class="lb-close" aria-label="Close">&times;</a></div>
+      <div class="lightbox" id="shot-10"><a href="#gallery-closed" class="lb-bg" aria-label="Close"></a><figure><img src="public/images/gallery/10.jpg" alt="Crowded nightclub dance floor" width="1600" height="900" loading="lazy"><figcaption>Club night &middot; 10 / 12</figcaption></figure><a href="#shot-9" class="lb-nav lb-prev" aria-label="Previous">&lsaquo;</a><a href="#shot-11" class="lb-nav lb-next" aria-label="Next">&rsaquo;</a><a href="#gallery-closed" class="lb-close" aria-label="Close">&times;</a></div>
+      <div class="lightbox" id="shot-11"><a href="#gallery-closed" class="lb-bg" aria-label="Close"></a><figure><img src="public/images/gallery/11.jpg" alt="Old motel sign in Port Gellhorn at night" width="1600" height="900" loading="lazy"><figcaption>Port Gellhorn &middot; 11 / 12</figcaption></figure><a href="#shot-10" class="lb-nav lb-prev" aria-label="Previous">&lsaquo;</a><a href="#shot-12" class="lb-nav lb-next" aria-label="Next">&rsaquo;</a><a href="#gallery-closed" class="lb-close" aria-label="Close">&times;</a></div>
+      <div class="lightbox" id="shot-12"><a href="#gallery-closed" class="lb-bg" aria-label="Close"></a><figure><img src="public/images/gallery/12.jpg" alt="Vice City skyline at night" width="1600" height="900" loading="lazy"><figcaption>Vice City by night &middot; 12 / 12</figcaption></figure><a href="#shot-11" class="lb-nav lb-prev" aria-label="Previous">&lsaquo;</a><a href="#shot-1" class="lb-nav lb-next" aria-label="Next">&rsaquo;</a><a href="#gallery-closed" class="lb-close" aria-label="Close">&times;</a></div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="cta" id="buy">
+      <img class="cta-bg" src="public/images/misc/cta.jpg" alt="" width="2000" height="1125" loading="lazy">
+      <div class="cta-inner reveal">
+        <span class="live-badge"><i></i> Out Now</span>
+        <h2 class="title">Leonida is <span class="grad">waiting.</span></h2>
+        <p class="lead">Grand Theft Auto VI is available now on PlayStation 5 and Xbox Series X|S. Head to the official site for editions and the latest news.</p>
+        <div class="platforms">
+          <span class="plat">PlayStation 5</span>
+          <span class="plat">Xbox Series X|S</span>
+        </div>
+        <a class="btn" href="https://www.rockstargames.com/VI" target="_blank" rel="noopener">Visit the Official Site &nearr;</a>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section" id="faq">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Questions</span>
+        <h2 class="title">Quick <span class="grad">FAQ</span></h2>
+      </div>
+
+      <div class="faq reveal">
+        <details open>
+          <summary>Is GTA VI out yet?</summary>
+          <p>Yes &mdash; Grand Theft Auto VI launched on <strong>19 November 2026</strong> for PlayStation 5 and Xbox Series X|S.</p>
+        </details>
+        <details>
+          <summary>Is GTA VI on PC?</summary>
+          <p>The official site only lists PlayStation 5 and Xbox Series X|S. Past GTA games reached PC after the console launch, so fans are hopeful.</p>
+        </details>
+        <details>
+          <summary>Where is the game set?</summary>
+          <p>In the fictional state of Leonida, a Florida-inspired setting built around Vice City and regions like the Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga.</p>
+        </details>
+        <details>
+          <summary>Who are the main characters?</summary>
+          <p>Lucia Caminos and Jason Duval &mdash; a criminal couple whose partnership is at the centre of the story.</p>
+        </details>
+        <details>
+          <summary>Is this the official GTA VI website?</summary>
+          <p>No. This is an unofficial fan-made site built with pure HTML &amp; CSS. For official info, visit <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener">rockstargames.com/VI</a>.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <a href="#top" class="brand"><img src="public/images/brand/logo-vi-small.png" alt="" width="51" height="40"><span>Grand Theft Auto</span></a>
+      <nav aria-label="Footer">
+        <a href="#story">Story</a>
+        <a href="#characters">People</a>
+        <a href="#leonida">Places</a>
+        <a href="#trailers">Trailers</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+    <div class="disclaimer">
+      <p>Unofficial fan site. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto, the GTA VI logo, artwork and screenshots are &copy; Rockstar Games, taken from the official GTA VI media downloads.</p>
+      <p>Made with pure HTML &amp; CSS &#9829;</p>
+    </div>
+  </footer>
+
+  <a href="#top" class="to-top" aria-label="Back to top">&uarr;</a>
+</body>
+</html>
