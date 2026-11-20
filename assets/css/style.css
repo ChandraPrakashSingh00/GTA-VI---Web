@@ -1,9 +1,9 @@
 /* =========================================================
    GTA VI — Fan Site  |  Pure HTML + CSS (no JavaScript)
-   Images: public/images/*  (official Rockstar media downloads)
+   Images: assets/images/*  (official Rockstar media downloads)
    ========================================================= */
 
-/* ---------- Self-hosted fonts (public/fonts) ---------- */
+/* ---------- Self-hosted fonts (assets/fonts) ---------- */
 @font-face { font-family: 'Anton'; font-style: normal; font-weight: 400; font-display: swap; src: url('../fonts/anton-400.woff2') format('woff2'); }
 @font-face { font-family: 'Pacifico'; font-style: normal; font-weight: 400; font-display: swap; src: url('../fonts/pacifico-400.woff2') format('woff2'); }
 @font-face { font-family: 'Poppins'; font-style: normal; font-weight: 400; font-display: swap; src: url('../fonts/poppins-400.woff2') format('woff2'); }
